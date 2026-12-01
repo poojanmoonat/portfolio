@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Poojan Moonat – Digital Strategy &amp; Marketing Portfolio</title>
+    <meta
+      name="description"
+      content="Final-year Bachelor of Digital Strategies student at Jai Hind College, Mumbai. Explore marketing case studies, SEO audits, and product prototypes."
+    />
+    <meta
+      name="keywords"
+      content="Poojan Moonat, Digital Strategy, Digital Marketing, Business Development, Jai Hind College, Mumbai, Portfolio, SEO Audit, No-Code Prototypes"
+    />
+    <meta name="author" content="Poojan Moonat" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Social Sharing Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Poojan Moonat" />
+    <meta property="og:title" content="Poojan Moonat – Digital Strategy &amp; Marketing Portfolio" />
+    <meta
+      property="og:description"
+      content="Final-year Bachelor of Digital Strategies student at Jai Hind College, Mumbai. Explore marketing case studies, SEO audits, and product prototypes."
+    />
+    <meta property="og:image" content="/assets/aistudio/Screenshot_2026-12-01_232103_50e29db5.png" />
+
+    <!-- Twitter / X Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Poojan Moonat – Digital Strategy &amp; Marketing Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Final-year Bachelor of Digital Strategies student at Jai Hind College, Mumbai. Explore marketing case studies, SEO audits, and product prototypes."
+    />
+    <meta name="twitter:image" content="/assets/aistudio/Screenshot_2026-12-01_232103_50e29db5.png" />
+
+    <!-- Typography: Plus Jakarta Sans + Fraunces from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Schema.org JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Poojan Moonat",
+        "jobTitle": "Digital Strategy & Marketing Student",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Jai Hind College, Mumbai"
+        },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Mumbai, India"
+        },
+        "knowsAbout": [
+          "Digital Marketing",
+          "Business Development",
+          "SEO Strategy",
+          "Product Prototyping",
+          "Google AppSheet"
+        ]
+      }
+    </script>
+
+    <!-- Prevent flash of wrong theme on initial render -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
